@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/login">
+    <fragment
+        android:id="@+id/login"
+        android:name="com.example.eskolartest.Login"
+        android:label="fragment_login"
+        tools:layout="@layout/fragment_login" >
+        <action
+            android:id="@+id/action_login_to_scholarHome"
+            app:destination="@id/scholarHome" />
+        <action
+            android:id="@+id/action_login_to_officerHome"
+            app:destination="@id/officerHome" />
+    </fragment>
+    <fragment
+        android:id="@+id/qrpage"
+        android:name="com.example.eskolartest.Qrpage"
+        android:label="fragment_qrpage"
+        tools:layout="@layout/fragment_qrpage" />
+    <fragment
+        android:id="@+id/scorecard"
+        android:name="com.example.eskolartest.Scorecard"
+        android:label="fragment_scorecard"
+        tools:layout="@layout/fragment_scorecard" />
+    <fragment
+        android:id="@+id/scholarHome"
+        android:name="com.example.eskolartest.ScholarHome"
+        android:label="fragment_scholar_home"
+        tools:layout="@layout/fragment_scholar_home" />
+    <fragment
+        android:id="@+id/officerHome"
+        android:name="com.example.eskolartest.OfficerHome"
+        android:label="fragment_officer_home"
+        tools:layout="@layout/fragment_officer_home" >
+        <action
+            android:id="@+id/action_officerHome_to_qrScanner"
+            app:destination="@id/qrScanner" />
+    </fragment>
+    <fragment
+        android:id="@+id/qrScanner"
+        android:name="com.example.eskolartest.QrScanner"
+        android:label="fragment_qr_scanner"
+        tools:layout="@layout/fragment_qr_scanner" />
+</navigation>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:title="Home"
+        android:icon="@drawable/home_svgrepo_com"
+        android:id="@+id/scholarhome"/>
+    <item android:title="My QR"
+        android:icon="@drawable/qr_code_svgrepo_com__1_"
+        android:id="@+id/qrpage"/>
+    <item android:title="Scorecard"
+        android:icon="@drawable/card_svgrepo_com"
+        android:id="@+id/scorecardpage"/>
+</menu>

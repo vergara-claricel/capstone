@@ -1,0 +1,83 @@
+<MotionScene xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:motion="http://schemas.android.com/apk/res-auto">
+
+    <Transition
+        motion:constraintSetStart="@id/start"
+        motion:constraintSetEnd="@id/end"
+        motion:duration="2000" />
+
+    <!-- START -->
+    <ConstraintSet android:id="@+id/start">
+
+        <Constraint
+            android:id="@id/logo"
+            motion:layout_constraintTop_toTopOf="parent"
+            motion:layout_constraintBottom_toBottomOf="parent"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintEnd_toEndOf="parent"
+            />
+
+        <Constraint
+            android:id="@id/username"
+            motion:layout_constraintTop_toBottomOf="@+id/logo"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="20dp"/>
+
+        <Constraint
+            android:id="@id/password"
+            motion:layout_constraintTop_toBottomOf="@+id/username"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="20dp"/>
+
+        <Constraint
+            android:id="@id/loginBtn"
+            motion:layout_constraintTop_toBottomOf="@+id/password"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="20dp"/>
+
+    </ConstraintSet>
+
+    <!-- END -->
+    <ConstraintSet android:id="@+id/end">
+
+        <Constraint
+            android:id="@id/logo"
+            android:alpha="1"
+            motion:layout_constraintTop_toTopOf="parent"
+            motion:layout_constraintEnd_toEndOf="parent"
+            motion:layout_constraintStart_toStartOf="parent"
+            android:layout_height="400dp"/>
+
+        <Constraint
+            android:id="@id/username"
+            android:alpha="1"
+            android:layout_marginTop="80dp"
+            motion:layout_constraintTop_toBottomOf="@+id/logo"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintEnd_toEndOf="parent"
+            android:layout_height="wrap_content"
+            />
+
+        <Constraint
+            android:id="@id/password"
+            android:alpha="1"
+            motion:layout_constraintTop_toBottomOf="@id/username"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintEnd_toEndOf="parent"
+            android:layout_height="wrap_content"/>
+
+        <Constraint
+            android:id="@id/loginBtn"
+            android:alpha="1"
+            motion:layout_constraintTop_toBottomOf="@id/password"
+            motion:layout_constraintStart_toStartOf="parent"
+            motion:layout_constraintEnd_toEndOf="parent"
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"/>
+
+    </ConstraintSet>
+
+</MotionScene>
